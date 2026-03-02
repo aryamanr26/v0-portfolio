@@ -130,7 +130,7 @@ export function AboutSection() {
             >
               <p>
                 {
-                  "I'm a robotics engineer with deep expertise in autonomous systems, field robotics, and end-to-end system integration. My work sits at the intersection of software engineering and physical systems \u2014 I design perception pipelines, implement planning algorithms, and deploy them on real hardware operating in unstructured environments."
+                  "I'm a robotics engineer with deep expertise in autonomous systems, field robotics, and end-to-end system integration. My work sits at the intersection of software engineering and physical systems. I design perception pipelines, implement planning algorithms, and deploy them on real hardware operating in unstructured environments."
                 }
               </p>
               <p>
@@ -140,7 +140,7 @@ export function AboutSection() {
               </p>
               <p>
                 {
-                  "I believe the best robotics engineers understand the full stack \u2014 from the math behind the algorithms to the mud on the wheels."
+                  "I believe the best robotics engineers understand the full stack, from from the math behind the algorithms to the mud on the wheels."
                 }
               </p>
             </motion.div>
